@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://fruitier13.fr/blog.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -63,6 +63,11 @@
   <url>
     <loc>https://fruitier13.fr/blog-idees-cadeaux-gourmands-noel.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fruitier13.fr/blog-noel-au-fruitier-paniers-garnis.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
